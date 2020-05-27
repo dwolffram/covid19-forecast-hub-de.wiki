@@ -4,7 +4,7 @@ Here we guide you through the process step by step. We assume that you already h
 
 _If you are already familiar with GitHub, our short version in [Pull Request Protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols) is probably sufficient._
 
-_If you've already commited your folder and want to add a new forecast, please see [Subsequent Submissions](##Subsequent-Submissions)._
+_If you've already commited your folder and want to add a new forecast, please see [Subsequent Submissions](#Subsequent-Submissions)._
 
 # Fork the repository
 1. Go to https://github.com/KITmetricslab/covid19-forecast-hub-de and click on `Fork` in the top right corner:
@@ -53,4 +53,4 @@ If you've already created your submission folder and want to add a new forecast,
 
 4b. Drag and drop your newest forecast file.
 
-Afterwards continue fromm step 5 until the end.
+Afterwards continue from step 5 until the end.
