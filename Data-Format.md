@@ -9,4 +9,5 @@ Most groups are providing their forecasts in a quantile-based format. We have de
 * `type`: one of either `"point"` or `"quantile"`.
 * `quantile`: a value between 0 and 1 (inclusive), stating which quantile is displayed in this row. if `type=="point"` then `NA`.
 * `value`: a numeric value representing the value of the quantile function evaluated at the probability specified in quantile
+
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30th percentile of the distribution is 10. If `type` is `"point"` and `value` is 15, then this row is saying that the point estimate from this model is 15.
