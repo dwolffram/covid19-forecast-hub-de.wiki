@@ -2,7 +2,7 @@ As an external contributor you can't upload files directly, that's why you have 
 
 Here we guide you through the process step by step. We assume that you already have your forecasts in the [required submission format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
 
-If you are already familiar with github, our short version in [Pull request protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
+_If you are already familiar with github, our short version in [Pull Request Protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols) is probably sufficient._
 
 # Fork the repository
 1. Go to https://github.com/KITmetricslab/covid19-forecast-hub-de and click on `Fork` in the top right corner:
@@ -34,5 +34,6 @@ This will create your personal copy of the repository. You can always come back 
 That's it - now our validation scripts will check the data format, this may take a while. 
 ![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
 
-When it has completed successfully, your submission will show in the `data_processed/` folder of the main repository.
+When it has completed successfully, your submission will be merged to the main repository by one of our admins, with the additional manual check that the `forecast_date` is either the date the pull request was submitted or the previous date. Any exceptions to this rule should be justified and documented with a comment on the pull request.
+
 You can also find your pull request [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls). If you run into any problems, please refer to our [troubleshooting](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests) or get in touch!
