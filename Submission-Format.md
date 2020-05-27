@@ -189,9 +189,9 @@ week time period.
 Values in the `location` column must be
 
 - "GM" or
-- a two-digit number representing the state (Bundesland)
-[fips numeric code](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_germany.csv). 
-TODO: only the numbers or GM01?
+- a [FIPS code](https://en.wikipedia.org/wiki/List_of_FIPS_region_codes_(G%E2%80%93I)#GM:_Germany) representing the state (Bundesland)
+
+A file with FIPS codes for states in Germany is available [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/template/state_codes_germany.csv). 
 
 This location identifies the geographical location for the forecast.
 
