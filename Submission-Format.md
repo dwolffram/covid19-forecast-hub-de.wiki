@@ -42,13 +42,9 @@ Within each subdirectory, there should be a metadata file, a license file
 
 
 ### Metadata 
-TODO: WHAT DO WE REQUIRE?
 
 Participating teams must provide a metadata file (see [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt), 
-including methodological detail about their approach and a link to a file 
-(or a file itself) describing the methods used. 
-
-Note that the information in the `methods` field in the metadata is what will be shown on the [interactive visualization](https://reichlab.io/covid19-forecast-hub/) when a user hovers on your team name. For this reason, we request that the description be brief, around 200 characters (although at the moment this is not strictly enforced).
+including methodological detail about their approach.
 
 The metadata file should have the following format
 
