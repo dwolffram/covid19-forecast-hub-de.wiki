@@ -11,6 +11,7 @@ _If you are already familiar with GitHub, our short version in [Pull Request Pro
 This will create your personal copy of the repository. You can always come back to your fork by clicking on the `Fork` button. 
 
 # Commit first submission to your fork
+If you've already commited your folder and want to add a new forecast, please see [## Subsequent Submissions].
 2. In your fork navigate to the folder `data-processed/`. This is where all forecasts are stored.
 3. Click on "Upload files"
 ![upload1](https://user-images.githubusercontent.com/25206417/82996637-8bdcb780-a005-11ea-98c2-55a1e1f96497.JPG)
@@ -39,3 +40,9 @@ That's it - now our validation scripts will check the data format, this may take
 When it has completed successfully, your submission will be merged to the main repository by one of our admins, with the additional manual check that the `forecast_date` is either the date the pull request was submitted or the previous date. Any exceptions to this rule should be justified and documented with a comment on the pull request.
 
 You can also find your pull request [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls). If you run into any problems, please refer to our [troubleshooting](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests) or get in touch!
+
+
+## Subsequent Submissions
+2b. In your fork navigate to the folder `data-processed/`.
+3b. Click on "Upload files".
+4b. Drag and drop your newest forecast file.
