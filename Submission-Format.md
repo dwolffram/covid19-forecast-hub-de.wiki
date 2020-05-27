@@ -263,7 +263,7 @@ pull requests for new data in data-processed/ will be automatically run.
 
 When a pull request is submitted, 
 the data are validated through [Travis CI](https://travis-ci.org/) which runs
-the tests in [test-formatting.py](../code/validation/test-formatting.py).
+the tests in [test-formatting.py](https://github.com/KITmetricslab/covid19-forecast-hub-de/code/validation/test-formatting.py).
 The intent for these tests are to validate the requirements above and 
 specifically enumerated [on the wiki](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Validation-Checks).
 Please [let us know](https://github.com/KITmetricslab/covid19-forecast-hub-de/issues) 
