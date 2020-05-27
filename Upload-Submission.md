@@ -17,7 +17,7 @@ This will create your personal copy of the repository. You can always come back 
 4. Drag and drop your submission folder
 ![upload2](https://user-images.githubusercontent.com/25206417/82996811-cd6d6280-a005-11ea-8158-78421909dccf.JPG)
 
-5. Select `commit directly to the master branch` and click on `Commit changes` (Note: this will commit to your fork)
+5. Select `commit directly to the master branch` and click on `Commit changes` (Note: this will commit to your fork). _This may look like the files are uploaded seperately, but it will actually create the folder._
 ![upload3](https://user-images.githubusercontent.com/25206417/82997254-6dc38700-a006-11ea-9cb1-9c1c8ad55fc4.JPG)
 
 # Create pull request
