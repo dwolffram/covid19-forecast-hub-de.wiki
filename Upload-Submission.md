@@ -15,5 +15,13 @@ This will create your personal copy of the repository. You can always come back 
 ![upload3](https://user-images.githubusercontent.com/25206417/82997254-6dc38700-a006-11ea-9cb1-9c1c8ad55fc4.JPG)
 6. Now that your submission is uploaded to your fork, the next step is to open a pull request to _pull_ your submission to the main repository. In your fork click on `New pull request`:
 ![pr](https://user-images.githubusercontent.com/25206417/82997754-17a31380-a007-11ea-8feb-0ecbe06ef2a6.JPG)
-7. Make sure the base repository is the main repository (KITmetricslab) and the head repository is your fork (instead of dwolffram it should be your username)
+7. Make sure the base repository is the main repository (KITmetricslab) and the head repository is your fork (instead of dwolffram it should be your username) and then click on `Create pull request`
 ![pr2](https://user-images.githubusercontent.com/25206417/82998238-c47d9080-a007-11ea-9e1b-69f6c58647f7.JPG)
+8. Enter a title (for example your model name and forecast date) and click on `Create pull request`.
+![pr3](https://user-images.githubusercontent.com/25206417/82998836-7d43cf80-a008-11ea-8c56-ac6cfe7fd108.JPG)
+![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
+
+That's it - now our validation scripts will check the data format, this may take a while. 
+![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
+
+You can also find your pull request [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls). For troubleshooting, please refer to https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests or get in touch!
