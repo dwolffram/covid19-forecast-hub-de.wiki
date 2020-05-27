@@ -11,14 +11,7 @@ These instructions provide detail about the
 [validation](#Data-validation)
 **that you can do prior to this pull request.** (TODO)
 In addition, we describe 
-[meta-data](#Meta-data) that each model should provide.
-
-
-*Table of Contents*
-
-- [data formatting](#Data-formatting)
-- [data validation](#Data-validation)
-- [metadata format](#Meta-data)
+[meta-data](#Metadata) that each model should provide.
 
 
 ## Data formatting
