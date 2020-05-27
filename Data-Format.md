@@ -11,3 +11,5 @@ Most groups are providing their forecasts in a quantile-based format. We have de
 * `value`: a numeric value representing the value of the quantile function evaluated at the probability specified in quantile
 
 For example, if `quantile` is 0.3 and `value` is 10, then this row is saying that the 30th percentile of the distribution is 10. If `type` is `"point"` and `value` is 15, then this row is saying that the point estimate from this model is 15.
+
+![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
