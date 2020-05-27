@@ -71,7 +71,7 @@ where
 - `team` is the teamname, and
 - `model` is the name of your model. 
 
-The date YYYY-MM-DD is the date the forecasts were made from your mdoel, 
+The date YYYY-MM-DD is the date the forecasts were made from your model, 
 i.e. the most recent data is YYYY-MM-DD.
 
 The `team` and `model` in this file must match the `team` and `model` in the
