@@ -2,6 +2,6 @@ Welcome to the covid19-forecast-hub-de wiki!
 
 1. [Home](https://github.com/dwolffram/covid19-forecast-hub-de/wiki)
 2. [Data Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Data-Format)
-3. Submitting Forecasts
+3. [Submitting Forecasts](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submitting-Forecasts)
    * [Pull Request Protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
    * [Troubleshooting Pull Requests](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
