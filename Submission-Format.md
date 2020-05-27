@@ -13,6 +13,8 @@ These instructions provide detail about the
 In addition, we describe 
 [meta-data](#Metadata) that each model should provide.
 
+For a detailed step by step guide on how to perform the pull request, please refer to [this page](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Upload-Submission).
+
 
 ## Data formatting
 
