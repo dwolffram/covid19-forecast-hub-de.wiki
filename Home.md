@@ -7,3 +7,4 @@ Welcome to the covid19-forecast-hub-de wiki!
    * [Upload Submission](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Upload-Submission)
    * [Pull Request Protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
    * [Troubleshooting Pull Requests](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
+   * [Validation Checks](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Validation-Checks)
