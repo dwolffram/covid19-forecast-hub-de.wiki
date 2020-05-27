@@ -247,7 +247,7 @@ for the `target`, `location`, and `quantile` associated with that row.
 
 An example inverse CDF is below.
 
-![plot of chunk example_inverse_cdf](./example_inverse_cdf-1.png)
+![plot of chunk example_inverse_cdf](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/example_inverse_cdf-1.png)
 
 
 
