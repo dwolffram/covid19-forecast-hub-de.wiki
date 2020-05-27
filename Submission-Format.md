@@ -156,7 +156,7 @@ A week-ahead forecast should represent the total number of incident deaths withi
 
 
 #### -1/0 day or wk ahead <target>
-Unlike the US hub we also allow for -1 wk ahead <target>, 0 wk ahead <target>, -1 day ahead <target> and 0 day ahead <target> which, if they have already been observed (this may or may not be the case for 0 wk ahead) are assigned type = "observed". We decided to include this as there is more heterogeneity concerning the ground truths used by different teams. By also storing the last observed values as provided by teams it becomes easier to spot such differences.
+Unlike the US hub we also allow for -1 wk ahead <target>, 0 wk ahead <target>, -1 day ahead <target> and 0 day ahead <target> which, if they have already been observed (this may or may not be the case for 0 wk ahead) are assigned `type = "observed"`. We decided to include this as there is more heterogeneity concerning the ground truths used by different teams. By also storing the last observed values as provided by teams it becomes easier to spot such differences.
 
 
 ### `target_end_date`
