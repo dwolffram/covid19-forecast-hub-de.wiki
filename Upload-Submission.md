@@ -2,6 +2,8 @@ As an external contributor you can't upload files directly, that's why you have 
 
 Here we guide you through the process step by step. We assume that you already have your forecasts in the [required submission format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format).
 
+If you are already familiar with github, our short version in [Pull request protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
+
 # Fork the repository
 1. Go to https://github.com/KITmetricslab/covid19-forecast-hub-de and click on `Fork` in the top right corner:
 ![fork](https://user-images.githubusercontent.com/25206417/82995308-b7f73900-a003-11ea-9be6-0143d632f72e.JPG)
