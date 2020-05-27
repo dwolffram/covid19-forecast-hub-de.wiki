@@ -7,7 +7,7 @@ so that automatic data validation checks are run.
 These instructions provide detail about the 
 [data format](#Data-formatting) as well as 
 [validation](#Data-validation)
-that you can do prior to this pull request. 
+**that you can do prior to this pull request.** (TODO)
 In addition, we describe 
 [meta-data](#Meta-data) that each model should provide.
 
