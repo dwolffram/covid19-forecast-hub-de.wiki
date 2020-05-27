@@ -269,5 +269,5 @@ Please [let us know](https://github.com/KITmetricslab/covid19-forecast-hub-de/is
 if the wiki is inaccurate.
 
 If the pull request fails, please 
-[follow these instructions](https://github.com/reichlab/covid19-forecast-hub/wiki/Troubleshooting-Pull-Requests)
+[follow these instructions](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
 for details on how to troubleshoot.
