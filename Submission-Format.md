@@ -111,11 +111,10 @@ This is the date on which the submitted forecast data was made available in `YYY
 Values in the `target` column must be a character (string) and be one of the 
 following specific targets:
 
-- "N day ahead cum death" where N is a number between 0 and 130
-- "N day ahead inc death" where N is a number between 0 and 130
-- "N wk ahead cum death"  where N is a number between 1 and  20
-- "N wk ahead inc death"  where N is a number between 1 and  20
-- "N day ahead inc hosp"  where N is a number between 0 and 130
+- "N day ahead cum death" where N is a number between -1 and 130
+- "N day ahead inc death" where N is a number between -1 and 130
+- "N wk ahead cum death"  where N is a number between -1 and  30
+- "N wk ahead inc death"  where N is a number between -1 and  30
 
 For week-ahead forecasts, we will use the specification of epidemiological weeks (EWs) [defined by the US CDC](https://wwwn.cdc.gov/nndss/document/MMWR_Week_overview.pdf). 
 There are standard software packages to convert from dates to epidemic weeks and vice versa. E.g. [MMWRweek](https://cran.r-project.org/web/packages/MMWRweek/) for R and [pymmwr](https://pypi.org/project/pymmwr/) and [epiweeks](https://pypi.org/project/epiweeks/) for python.
@@ -155,12 +154,9 @@ For week-ahead forecasts with `forecast_date` of Sunday or Monday of EW12, a 1 w
 A week-ahead forecast should represent the total number of incident deaths within a given epiweek (from Sunday through Saturday, inclusive).
 
 
-#### N day ahead inc hosp
 
-This target is the incident (daily) number of deaths predicted by the model
-on day N after `forecast_date`.
-
-As an example, for day-ahead forecasts with a `forecast_date` of a Monday, a 1 day ahead inc hosp forecast corresponds to the number of incident hospitalizations on Tuesday, 2 day ahead to Wednesday, etc.... 
+#### -1/0 day or wk ahead <target>
+Unlike the US hub we also allow for -1 wk ahead <target>, 0 wk ahead <target>, -1 day ahead <target> and 0 day ahead <target> which, if they have already been observed (this may or may not be the case for 0 wk ahead) are assigned type = "observed". We decided to include this as there is more heterogeneity concerning the ground truths used by different teams. By also storing the last observed values as provided by teams it becomes easier to spot such differences.
 
 
 ### `target_end_date`
