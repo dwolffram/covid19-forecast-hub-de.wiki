@@ -30,7 +30,7 @@ This will create your personal copy of the repository. You can always come back 
 8. Enter a title (for example your model name and forecast date) and click on `Create pull request`.
 ![pr3](https://user-images.githubusercontent.com/25206417/82998836-7d43cf80-a008-11ea-8c56-ac6cfe7fd108.JPG)
 
-#
+# Wait for validation and merge (by admins)
 That's it - now our validation scripts will check the data format, this may take a while. 
 ![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
 
