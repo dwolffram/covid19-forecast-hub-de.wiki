@@ -25,7 +25,8 @@ This will create your personal copy of the repository. You can always come back 
 ![pr3](https://user-images.githubusercontent.com/25206417/82998836-7d43cf80-a008-11ea-8c56-ac6cfe7fd108.JPG)
 
 #
-That's it - now our validation scripts will check the data format, this may take a while. When it has completed successfully, your submission will show in the `data_processed/` folder of the main repository.
+That's it - now our validation scripts will check the data format, this may take a while. 
 ![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
 
+When it has completed successfully, your submission will show in the `data_processed/` folder of the main repository.
 You can also find your pull request [here](https://github.com/KITmetricslab/covid19-forecast-hub-de/pulls). If you run tino any problems, please refer to our [troubleshooting](https://github.com/KITmetricslab/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests) or get in touch!
