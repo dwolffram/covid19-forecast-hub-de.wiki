@@ -21,6 +21,7 @@ For a detailed step by step guide on how to perform the pull request, please ref
 The automatic check validates both the filename and file contents to ensure the 
 file can be used in the visualization and ensemble forecasting.
 
+_You can find an example forecast in this [folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
 
 ### Subdirectory
 
