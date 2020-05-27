@@ -1,4 +1,4 @@
-_This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
+_This is an adapted version of [materials](https://github.com/reichlab/covid19-forecast-hub#data-model) provided by the US COVID-19 Forecast Hub under the MIT license._
 
 Most groups are providing their forecasts in a quantile-based format. We have developed a general data model that can be used to represent all of the forecasts that have been made publicly available. The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
 
