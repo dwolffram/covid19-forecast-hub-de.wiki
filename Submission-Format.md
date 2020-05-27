@@ -7,10 +7,7 @@ Data in this directory should be added to the repository through a pull request
 so that automatic data validation checks are run.
 
 These instructions provide detail about the 
-[data format](#Data-formatting) as well as 
-[validation](#Data-validation)
-**that you can do prior to this pull request.** (TODO: leave away for now?)
-In addition, we describe 
+[data format](#Data-formatting) as well as the
 [meta-data](#Metadata) that each model should provide.
 
 For a detailed step by step guide on how to perform the pull request, please refer to the section [Upload Submission](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Upload-Submission).
