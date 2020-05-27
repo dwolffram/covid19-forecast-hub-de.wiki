@@ -40,7 +40,7 @@ Within each subdirectory, there should be a metadata file, a license file
 
 ### Metadata 
 
-Participating teams must provide a metadata file (see [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt), 
+Participating teams must provide a metadata file (see [example](https://github.com/KITmetricslab/covid19-forecast-hub-de/blob/master/data-processed/ABC-exampleModel1/metadata-ABC-exampleModel1.txt)), 
 including methodological detail about their approach.
 
 The metadata file should have the following format
