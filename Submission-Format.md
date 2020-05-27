@@ -16,7 +16,6 @@ In addition, we describe
 
 *Table of Contents*
 
-- [ground truth data](#ground-truth-data)
 - [data formatting](#Data-formatting)
 - [data validation](#Data-validation)
 - [metadata format](#Meta-data)
