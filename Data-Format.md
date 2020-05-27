@@ -3,7 +3,7 @@ _This is an adapted version of materials provided by the US COVID-19 Forecast Hu
 Most groups are providing their forecasts in a quantile-based format. We have developed a general data model that can be used to represent all of the forecasts that have been made publicly available. The tabular version of the data model is a simple, long-form data format, with six required columns and several optional columns:
 
 ![example](https://user-images.githubusercontent.com/25206417/83005665-605fca00-a011-11ea-9c97-bbc153411f6b.JPG)
-_You can find an example forecast in this [folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
+_You can find an example forecast in [this folder](https://github.com/KITmetricslab/covid19-forecast-hub-de/tree/master/data-processed/ABC-exampleModel1)._
 
 * `forecast_date`: the date on which the submitted forecast data was made available in `YYYY-MM-DD` format. In general, this will typically be the date on which the model finishes running and produces the standard formatted file. `forecast_date `should correspond and be redundant with the date in the filename, but is included here by request from some analysts. We will enforce that the forecast_date for a file must be either the date on which the file was submitted to the repository or the previous day. Exceptions will be made for legitimate extenuating circumstances.
 * `target`: a unique id for the target
