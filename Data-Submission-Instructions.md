@@ -1,5 +1,3 @@
-# Data submission instructions
-
 This page is intended to provide teams with all the information they need to
 submit forecasts.
 All forecasts should be submitted directly to the [data-processed/](./) folder.
