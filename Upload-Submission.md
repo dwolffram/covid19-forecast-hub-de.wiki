@@ -11,7 +11,8 @@ _If you are already familiar with GitHub, our short version in [Pull Request Pro
 This will create your personal copy of the repository. You can always come back to your fork by clicking on the `Fork` button. 
 
 # Commit first submission to your fork
-If you've already commited your folder and want to add a new forecast, please see [## Subsequent Submissions].
+_If you've already commited your folder and want to add a new forecast, please see [Subsequent Submissions](##Subsequent-Submissions) and do steps 2b-4b._
+
 2. In your fork navigate to the folder `data-processed/`. This is where all forecasts are stored.
 3. Click on "Upload files"
 ![upload1](https://user-images.githubusercontent.com/25206417/82996637-8bdcb780-a005-11ea-98c2-55a1e1f96497.JPG)
