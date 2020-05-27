@@ -1,4 +1,4 @@
-_This is an adapted version of [materials](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md) provided by the US COVID-19 Forecast Hub under the MIT license _
+_This is an adapted version of [materials](https://github.com/reichlab/covid19-forecast-hub/blob/master/data-processed/README.md) provided by the US COVID-19 Forecast Hub under the MIT license._
 
 This page is intended to provide teams with all the information they need to
 submit forecasts.
