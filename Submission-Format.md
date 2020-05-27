@@ -1,3 +1,5 @@
+_This is an adapted version of materials provided by the US COVID-19 Forecast Hub under the MIT license (https://github.com/reichlab/covid19-forecast-hub#data-model)_
+
 This page is intended to provide teams with all the information they need to
 submit forecasts.
 All forecasts should be submitted directly to the [data-processed/](./) folder.
