@@ -1,5 +1,6 @@
 1. [Home](https://github.com/dwolffram/covid19-forecast-hub-de/wiki)
 2. [Data Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Data-Format)
-3. [Submitting Forecasts](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submitting-Forecasts)
+3. [Submitting Forecasts]
+   * [Submission Format](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Submission-Format)
    * [Pull Request Protocols](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Pull-Request-Protocols)
    * [Troubleshooting Pull Requests](https://github.com/dwolffram/covid19-forecast-hub-de/wiki/Troubleshooting-Pull-Requests)
