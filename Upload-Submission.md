@@ -26,7 +26,7 @@ This will create your personal copy of the repository. You can always come back 
 6. Now that your submission is uploaded to your fork, the next step is to open a pull request to _pull_ your submission to the main repository. In your fork click on `New pull request`:
 ![pr](https://user-images.githubusercontent.com/25206417/82997754-17a31380-a007-11ea-8feb-0ecbe06ef2a6.JPG)
 
-7. Make sure the base repository is the main repository (KITmetricslab) and the head repository is your fork (instead of dwolffram it should be your username) and then click on `Create pull request`
+7. Make sure the `base repository` is the main repository (KITmetricslab) and the `head repository` is your fork (instead of dwolffram it should be your username) and then click on `Create pull request`
 ![pr2](https://user-images.githubusercontent.com/25206417/82998238-c47d9080-a007-11ea-9e1b-69f6c58647f7.JPG)
 
 8. Enter a title (for example your model name and forecast date) and click on `Create pull request`.
