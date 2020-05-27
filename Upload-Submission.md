@@ -7,7 +7,7 @@ Here we guide you through the process step by step. We assume that you already h
 ![fork](https://user-images.githubusercontent.com/25206417/82995308-b7f73900-a003-11ea-9be6-0143d632f72e.JPG)
 This will create your personal copy of the repository. You can always come back to your fork by clicking on the `Fork` button. 
 
-# Upload/commit submission to your fork
+# Commit submission to your fork
 2. In your fork navigate to the folder `data-processed/`. This is where all forecasts are stored.
 3. Click on "Upload files"
 ![upload1](https://user-images.githubusercontent.com/25206417/82996637-8bdcb780-a005-11ea-98c2-55a1e1f96497.JPG)
@@ -24,6 +24,7 @@ This will create your personal copy of the repository. You can always come back 
 8. Enter a title (for example your model name and forecast date) and click on `Create pull request`.
 ![pr3](https://user-images.githubusercontent.com/25206417/82998836-7d43cf80-a008-11ea-8c56-ac6cfe7fd108.JPG)
 
+#
 That's it - now our validation scripts will check the data format, this may take a while. When it has completed successfully, your submission will show in the `data_processed/` folder of the main repository.
 ![travis](https://user-images.githubusercontent.com/25206417/82999597-897c5c80-a009-11ea-8e45-871699c7bd06.JPG)
 
